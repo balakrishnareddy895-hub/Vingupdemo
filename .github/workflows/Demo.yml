@@ -47,9 +47,9 @@ jobs:
           fi
 
       - name: Setup Node.js
-        uses: actions/setup-node@v4
+        uses: actions/setup-node@v5
         with:
-          node-version: '20'
+          node-version: '22'
 
       - name: Verify required PWA files & syntax
         working-directory: ./VingupChat_v39
